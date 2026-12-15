@@ -18,6 +18,10 @@ Trong mục **08 — Bảng dữ liệu & bộ lọc**, mẫu **Chỉnh sửa tr
 
 Quy cách: chữ 14/20px, ô nhập cao 44px, padding ô 8px, tiêu đề cột bám trên, bảng rộng tối thiểu 1080px và cuộn ngang trong vùng riêng trên màn hình nhỏ. Thông số và hướng dẫn được trình bày ngay dưới mẫu.
 
+### Nút nhận diện navy và gold
+
+Trong mục **05 — Nút, nhãn & điều khiển**, nhóm `#brand-buttons` bổ sung nút navy/chữ trắng/đường nhấn vàng, biến thể gold và outline, các cỡ 44/56px và trạng thái hover/active/focus/disabled. Có mẫu đầu khối navy với đường vàng 3px, ví dụ thanh tác vụ, mã HTML/CSS để sao chép và tệp CSS tải trực tiếp.
+
 ## Xem trên máy
 
 Mở `index.html` bằng Chrome hoặc Edge. Có thể chạy một máy chủ tĩnh, ví dụ `python -m http.server 8000`, rồi mở http://localhost:8000.
