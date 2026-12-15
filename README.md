@@ -28,7 +28,7 @@ Trong mục **04 — Khung & khoảng cách**, nhóm `#layout-recipes` có hai m
 
 ### Footer dùng chung
 
-Mẫu `#footer-pattern` trong mục **04** có bố cục thông tin LYDINC/địa chỉ và liên hệ/hỗ trợ, đường phân cách và bản quyền. Footer này cũng được áp dụng tại cuối trang. Có mã HTML/CSS để sao chép và tải CSS; hai cột trên desktop, một cột trên mobile, chữ nội dung 16/26px và vùng bấm liên kết ≥44px. Màu theo token sáng/tối của hệ thống. Thông tin liên hệ lấy từ ảnh người dùng cung cấp; thay bằng cấu hình đơn vị khi tái sử dụng. Liên kết mạng xã hội chỉ nên thêm sau khi có URL chính thức.
+Mẫu `#footer-pattern` trong mục **04** và footer cuối trang dùng bố cục theo ảnh: **LYDINC MAKER INNOVATION SPACE** và địa chỉ bên trái, **CONTACT US**, email/điện thoại và biểu tượng Zalo/Facebook/vị trí bên phải. Hàng trợ lý giáo dục STEAM LYDINC và bản quyền căn phải dưới đường phân cách. Footer giữ nền trắng, chữ tiêu đề 18/28px và nội dung 16/26px; mobile chuyển một cột. Có mã HTML/CSS sao chép và tải CSS. Email/điện thoại hoạt động; ba nút xã hội/vị trí hiển thị thông báo chưa cấu hình URL, cần gắn đường dẫn chính thức khi triển khai.
 
 ## Xem trên máy
 
