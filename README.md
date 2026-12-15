@@ -22,6 +22,10 @@ Quy cách: chữ 14/20px, ô nhập cao 44px, padding ô 8px, tiêu đề cột 
 
 Trong mục **05 — Nút, nhãn & điều khiển**, nhóm `#brand-buttons` bổ sung nút navy/chữ trắng/đường nhấn vàng, biến thể gold và outline, các cỡ 44/56px và trạng thái hover/active/focus/disabled. Có mẫu đầu khối navy với đường vàng 3px, ví dụ thanh tác vụ, mã HTML/CSS để sao chép và tệp CSS tải trực tiếp.
 
+### Cấu trúc phối màu theo từng vùng
+
+Trong mục **04 — Khung & khoảng cách**, nhóm `#layout-recipes` có hai mẫu phối màu hoàn chỉnh: **A — Màn hình nghiệp vụ** và **B — Trang giới thiệu/cổng thông tin**. Mỗi mẫu có bảng màu nền/chữ/viền/điểm nhấn, cỡ chữ và khoảng cách cho từng vùng; ô HEX để sao chép; mã HTML và CSS dùng lại. Các mẫu phối màu giữ bảng màu sáng/tối riêng cố định để đối chiếu thông số chính xác khi đổi theme tài liệu. Ảnh vector trong mẫu chỉ minh họa bố cục.
+
 ## Xem trên máy
 
 Mở `index.html` bằng Chrome hoặc Edge. Có thể chạy một máy chủ tĩnh, ví dụ `python -m http.server 8000`, rồi mở http://localhost:8000.
