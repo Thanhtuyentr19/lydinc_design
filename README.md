@@ -8,6 +8,8 @@ Bộ quy chuẩn UI dùng chung cho toàn hệ thống chuyển đổi số LYDI
 
 `index.html` là trang độc lập với toàn bộ CSS, JavaScript, hình ảnh và font được nhúng sẵn. Có Montserrat và Be Vietnam Pro, giao diện sáng/tối, bố cục responsive và chế độ in. Giấy phép font được nhúng trong phần `font-licenses` của HTML.
 
+Phông mặc định: **Be Vietnam Pro**. **Montserrat** là lựa chọn thứ hai trong menu phông toàn trang. Mẫu typography và token tải xuống sử dụng cùng quy chuẩn này.
+
 Dữ liệu và bản đồ dùng để minh họa UI. Các tương tác chạy trong trình duyệt, chưa kết nối dịch vụ nghiệp vụ.
 
 ## Xem trên máy
