@@ -26,6 +26,10 @@ Trong mục **05 — Nút, nhãn & điều khiển**, nhóm `#brand-buttons` b�
 
 Trong mục **04 — Khung & khoảng cách**, nhóm `#layout-recipes` có hai mẫu phối màu hoàn chỉnh: **A — Màn hình nghiệp vụ** và **B — Trang giới thiệu/cổng thông tin**. Mỗi mẫu có bảng màu nền/chữ/viền/điểm nhấn, cỡ chữ và khoảng cách cho từng vùng; ô HEX để sao chép; mã HTML và CSS dùng lại. Các mẫu phối màu giữ bảng màu sáng/tối riêng cố định để đối chiếu thông số chính xác khi đổi theme tài liệu. Ảnh vector trong mẫu chỉ minh họa bố cục.
 
+### Footer dùng chung
+
+Mẫu `#footer-pattern` trong mục **04** có bố cục thông tin LYDINC/địa chỉ và liên hệ/hỗ trợ, đường phân cách và bản quyền. Footer này cũng được áp dụng tại cuối trang. Có mã HTML/CSS để sao chép và tải CSS; hai cột trên desktop, một cột trên mobile, chữ nội dung 14/22px và vùng bấm liên kết ≥44px. Màu theo token sáng/tối của hệ thống. Thông tin liên hệ lấy từ ảnh người dùng cung cấp; thay bằng cấu hình đơn vị khi tái sử dụng. Liên kết mạng xã hội chỉ nên thêm sau khi có URL chính thức.
+
 ## Xem trên máy
 
 Mở `index.html` bằng Chrome hoặc Edge. Có thể chạy một máy chủ tĩnh, ví dụ `python -m http.server 8000`, rồi mở http://localhost:8000.
