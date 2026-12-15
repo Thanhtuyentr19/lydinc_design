@@ -16,7 +16,7 @@ Dữ liệu và bản đồ dùng để minh họa UI. Các tương tác chạy 
 
 Trong mục **08 — Bảng dữ liệu & bộ lọc**, mẫu **Chỉnh sửa trực tiếp trong bảng** (`#editable-table`) có bộ lọc chương trình/cốt lõi, tìm kiếm, thêm và xóa dòng, hoàn tác, kiểm tra mã trùng/trường bắt buộc/khoảng số, lưu bản nháp bằng localStorage và xuất CSV theo bộ lọc. Bản nháp chỉ tồn tại trên trình duyệt đang sử dụng; chưa có API lưu dữ liệu nghiệp vụ.
 
-Quy cách: chữ 14/20px, ô nhập cao 44px, padding ô 8px, tiêu đề cột bám trên, bảng rộng tối thiểu 1080px và cuộn ngang trong vùng riêng trên màn hình nhỏ. Thông số và hướng dẫn được trình bày ngay dưới mẫu.
+Quy cách: chữ 16/24px, ô nhập cao 44px, padding ô 8px, tiêu đề cột bám trên, bảng rộng tối thiểu 1080px và cuộn ngang trong vùng riêng trên màn hình nhỏ. Thông số và hướng dẫn được trình bày ngay dưới mẫu.
 
 ### Nút nhận diện navy và gold
 
@@ -28,7 +28,7 @@ Trong mục **04 — Khung & khoảng cách**, nhóm `#layout-recipes` có hai m
 
 ### Footer dùng chung
 
-Mẫu `#footer-pattern` trong mục **04** có bố cục thông tin LYDINC/địa chỉ và liên hệ/hỗ trợ, đường phân cách và bản quyền. Footer này cũng được áp dụng tại cuối trang. Có mã HTML/CSS để sao chép và tải CSS; hai cột trên desktop, một cột trên mobile, chữ nội dung 14/22px và vùng bấm liên kết ≥44px. Màu theo token sáng/tối của hệ thống. Thông tin liên hệ lấy từ ảnh người dùng cung cấp; thay bằng cấu hình đơn vị khi tái sử dụng. Liên kết mạng xã hội chỉ nên thêm sau khi có URL chính thức.
+Mẫu `#footer-pattern` trong mục **04** có bố cục thông tin LYDINC/địa chỉ và liên hệ/hỗ trợ, đường phân cách và bản quyền. Footer này cũng được áp dụng tại cuối trang. Có mã HTML/CSS để sao chép và tải CSS; hai cột trên desktop, một cột trên mobile, chữ nội dung 16/26px và vùng bấm liên kết ≥44px. Màu theo token sáng/tối của hệ thống. Thông tin liên hệ lấy từ ảnh người dùng cung cấp; thay bằng cấu hình đơn vị khi tái sử dụng. Liên kết mạng xã hội chỉ nên thêm sau khi có URL chính thức.
 
 ## Xem trên máy
 
@@ -49,3 +49,7 @@ Tham khảo cấu hình: https://vercel.com/docs/project-configuration/vercel-js
 ## Cập nhật
 
 Chỉnh sửa `index.html`, commit và push lên `main`. Khi repository đã kết nối với Vercel, các lần push tiếp theo sẽ được triển khai theo thiết lập Git của dự án.
+
+## Cỡ chữ dễ đọc trên toàn trang
+
+Nội dung nền 18px; menu, nút, nhãn, bảng, ô nhập, chú thích và footer chủ yếu 16px; mã mẫu và nhãn nhỏ tối thiểu 14px. Thang chữ: Display 52/62px, H1 34/44px, H2 28/36px, H3 24/32px, Body 18/28px, Label và Caption 16/24px. Mẫu typography và token JSON đã đồng bộ. Bố cục được kiểm tra từ 320 đến 1920px.
