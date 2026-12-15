@@ -1,0 +1,31 @@
+# LYDINC — Quy chuẩn giao diện và trải nghiệm
+
+Bộ quy chuẩn UI dùng chung cho toàn hệ thống chuyển đổi số LYDINC.
+
+## Nội dung
+
+17 phần: nền tảng thiết kế, bảng màu HEX/RGB, typography, bố cục, thành phần UI, biểu mẫu, điều hướng, bảng dữ liệu, phản hồi, biểu đồ, bản đồ minh họa, hình ảnh, icon, kiến trúc thành phần, dashboard, mã tham khảo và checklist bàn giao.
+
+`index.html` là trang độc lập với toàn bộ CSS, JavaScript, hình ảnh và font được nhúng sẵn. Có Montserrat và Be Vietnam Pro, giao diện sáng/tối, bố cục responsive và chế độ in. Giấy phép font được nhúng trong phần `font-licenses` của HTML.
+
+Dữ liệu và bản đồ dùng để minh họa UI. Các tương tác chạy trong trình duyệt, chưa kết nối dịch vụ nghiệp vụ.
+
+## Xem trên máy
+
+Mở `index.html` bằng Chrome hoặc Edge. Có thể chạy một máy chủ tĩnh, ví dụ `python -m http.server 8000`, rồi mở http://localhost:8000.
+
+## Deploy lên Vercel
+
+1. Trong Vercel chọn **Add New → Project**.
+2. Import repository **Thanhtuyentr19/lydinc_design**.
+3. Chọn nhánh **main**, Root Directory là thư mục gốc của repository.
+4. Framework Preset: **Other**. Cấu hình `vercel.json` đã đặt bỏ qua build và phục vụ thư mục gốc.
+5. Chọn **Deploy**, sau đó chia sẻ địa chỉ deployment do Vercel cung cấp.
+
+Không cần cài dependency hoặc biến môi trường. Nếu muốn mọi người xem mà không đăng nhập, kiểm tra Deployment Protection của dự án và quyền truy cập deployment production.
+
+Tham khảo cấu hình: https://vercel.com/docs/project-configuration/vercel-json
+
+## Cập nhật
+
+Chỉnh sửa `index.html`, commit và push lên `main`. Khi repository đã kết nối với Vercel, các lần push tiếp theo sẽ được triển khai theo thiết lập Git của dự án.
