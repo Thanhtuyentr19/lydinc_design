@@ -12,6 +12,12 @@ Phông mặc định: **Be Vietnam Pro**. **Montserrat** là lựa chọn thứ 
 
 Dữ liệu và bản đồ dùng để minh họa UI. Các tương tác chạy trong trình duyệt, chưa kết nối dịch vụ nghiệp vụ.
 
+### Bảng biểu nhập liệu
+
+Trong mục **08 — Bảng dữ liệu & bộ lọc**, mẫu **Chỉnh sửa trực tiếp trong bảng** (`#editable-table`) có bộ lọc chương trình/cốt lõi, tìm kiếm, thêm và xóa dòng, hoàn tác, kiểm tra mã trùng/trường bắt buộc/khoảng số, lưu bản nháp bằng localStorage và xuất CSV theo bộ lọc. Bản nháp chỉ tồn tại trên trình duyệt đang sử dụng; chưa có API lưu dữ liệu nghiệp vụ.
+
+Quy cách: chữ 14/20px, ô nhập cao 44px, padding ô 8px, tiêu đề cột bám trên, bảng rộng tối thiểu 1080px và cuộn ngang trong vùng riêng trên màn hình nhỏ. Thông số và hướng dẫn được trình bày ngay dưới mẫu.
+
 ## Xem trên máy
 
 Mở `index.html` bằng Chrome hoặc Edge. Có thể chạy một máy chủ tĩnh, ví dụ `python -m http.server 8000`, rồi mở http://localhost:8000.
