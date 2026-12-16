@@ -57,3 +57,7 @@ Nội dung nền 18px; menu, nút, nhãn, bảng, ô nhập, chú thích và foo
 ### Màu thanh tiến độ
 
 Thanh tiến độ và thanh kéo dùng navy dịu `#405D85` qua token `--progress`, thay cho xanh tươi. Theme tối dùng `#8098BA` để giữ độ rõ trên nền tối. Token tải xuống là `--lyd-progress: #405D85`.
+
+### Đồng bộ góp ý quy chuẩn từ Google Slides
+
+Điểm nhấn dùng vàng tươi `#FACC15`, vàng nhũ `#EAB308`, nền chọn `#FEF9C3`; liên kết và focus dùng navy `#1E3A5F`. Bảng sắc độ Gold, mã HEX/RGB, các ví dụ HTML/CSS và token tải xuống được cập nhật cùng nhau. Chữ phụ trên nền sáng dùng `#334155`. Chú giải biểu đồ có ô màu lớn hơn, tên trạng thái, số lượng và phần trăm. Thanh tiến độ giữ navy dịu `#405D85`.
