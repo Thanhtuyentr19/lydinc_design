@@ -53,3 +53,7 @@ Chỉnh sửa `index.html`, commit và push lên `main`. Khi repository đã k�
 ## Cỡ chữ dễ đọc trên toàn trang
 
 Nội dung nền 18px; menu, nút, nhãn, bảng, ô nhập, chú thích và footer chủ yếu 16px; mã mẫu và nhãn nhỏ tối thiểu 14px. Thang chữ: Display 52/62px, H1 34/44px, H2 28/36px, H3 24/32px, Body 18/28px, Label và Caption 16/24px. Mẫu typography và token JSON đã đồng bộ. Bố cục được kiểm tra từ 320 đến 1920px.
+
+### Màu thanh tiến độ
+
+Thanh tiến độ và thanh kéo dùng navy dịu `#405D85` qua token `--progress`, thay cho xanh tươi. Theme tối dùng `#8098BA` để giữ độ rõ trên nền tối. Token tải xuống là `--lyd-progress: #405D85`.
