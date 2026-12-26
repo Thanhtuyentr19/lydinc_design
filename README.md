@@ -1,6 +1,14 @@
 # LYDINC — Quy chuẩn giao diện và trải nghiệm
 
-Bộ quy chuẩn UI dùng chung cho toàn hệ thống chuyển đổi số LYDINC.
+Bộ quy chuẩn giao diện LYDINC với các mẫu đang dùng trong hệ thống quản lý đào tạo.
+
+## Tra cứu trong thư viện
+
+Chọn nhóm ở thanh bên hoặc mở tìm kiếm bằng Ctrl K (⌘ K trên macOS). Có thể nhập tiếng Việt không dấu, tên thành phần hoặc mã HEX. Enter mở kết quả đầu, Escape đóng hộp thoại. Trang tổng quan có chế độ lưới và danh sách. Trên điện thoại, nút Aa mở bộ chọn phông.
+
+Thang chữ cơ sở và thang chữ trong vùng quản trị nằm ở mục 03. Mục 04 minh họa danh mục chương trình. Bảng màu, ví dụ, CSS và JSON tải xuống dùng các biến từ `frontend/src/design-system/tokens.css`. Các biến đã nhúng vào trang để dùng ngoại tuyến. Khi bộ biến thay đổi, kiểm tra lại cả tệp tải xuống và bảng HEX/RGB. Chế độ tối chỉ áp dụng cho trang tài liệu.
+
+Các số trên trang đầu là số mục, số màu cơ sở và số phông trong thư viện. Dữ liệu minh họa ở các mục sau không kết nối với hệ thống nghiệp vụ.
 
 ## Nội dung
 
@@ -16,7 +24,7 @@ Dữ liệu và bản đồ dùng để minh họa UI. Các tương tác chạy 
 
 Trong mục **08 — Bảng dữ liệu & bộ lọc**, mẫu **Chỉnh sửa trực tiếp trong bảng** (`#editable-table`) có bộ lọc chương trình/cốt lõi, tìm kiếm, thêm và xóa dòng, hoàn tác, kiểm tra mã trùng/trường bắt buộc/khoảng số, lưu bản nháp bằng localStorage và xuất CSV theo bộ lọc. Bản nháp chỉ tồn tại trên trình duyệt đang sử dụng; chưa có API lưu dữ liệu nghiệp vụ.
 
-Quy cách: chữ 16/24px, ô nhập cao 44px, padding ô 8px, tiêu đề cột bám trên, bảng rộng tối thiểu 1080px và cuộn ngang trong vùng riêng trên màn hình nhỏ. Thông số và hướng dẫn được trình bày ngay dưới mẫu.
+Chữ trong ô nhập 16/24px, nhãn cột 13/20px, ô nhập cao 44px, padding ô 8px, tiêu đề cột bám trên, bảng rộng tối thiểu 1080px và cuộn ngang trong vùng riêng trên màn hình nhỏ. Thông số và hướng dẫn được trình bày ngay dưới mẫu.
 
 ### Nút nhận diện navy và gold
 
@@ -52,12 +60,12 @@ Chỉnh sửa `index.html`, commit và push lên `main`. Khi repository đã k�
 
 ## Cỡ chữ dễ đọc trên toàn trang
 
-Nội dung nền 18px; menu, nút, nhãn, bảng, ô nhập, chú thích và footer chủ yếu 16px; mã mẫu và nhãn nhỏ tối thiểu 14px. Thang chữ: Display 52/62px, H1 34/44px, H2 28/36px, H3 24/32px, Body 18/28px, Label và Caption 16/24px. Mẫu typography và token JSON đã đồng bộ. Bố cục được kiểm tra từ 320 đến 1920px.
+Trong giao diện quản trị, tiêu đề trang 28/36px (24/32px trên điện thoại), nội dung 14/21px, tiêu đề cột 13/20px và chú thích 12/18px. Thang chữ cơ sở dùng Display 52/62px, H1 34/44px, H2 28/36px, H3 24/32px, Body 18/28px, Label và Caption 16/24px. Mẫu typography và token JSON đã đồng bộ. Bố cục được kiểm tra từ 320 đến 1920px.
 
 ### Màu thanh tiến độ
 
 Thanh tiến độ và thanh kéo dùng navy dịu `#405D85` qua token `--progress`, thay cho xanh tươi. Theme tối dùng `#8098BA` để giữ độ rõ trên nền tối. Token tải xuống là `--lyd-progress: #405D85`.
 
-### Đồng bộ góp ý quy chuẩn từ Google Slides
+### Màu theo vai trò
 
-Điểm nhấn dùng vàng tươi `#FACC15`, vàng nhũ `#EAB308`, nền chọn `#FEF9C3`; liên kết và focus dùng navy `#1E3A5F`. Bảng sắc độ Gold, mã HEX/RGB, các ví dụ HTML/CSS và token tải xuống được cập nhật cùng nhau. Chữ phụ trên nền sáng dùng `#334155`. Chú giải biểu đồ có ô màu lớn hơn, tên trạng thái, số lượng và phần trăm. Thanh tiến độ giữ navy dịu `#405D85`.
+Thanh bên và dải tiêu đề dùng `#111C30`, nền trang `#EEF2F6`, chữ `#172033` và viền `#E2E8F0`. Nút chính trên nền navy dùng `#FACC15`, mục được chọn dùng nền `#FFF4D4`, vạch chọn trong cây dùng `#A18438`. Mẫu cổng thông tin và chân trang giữ màu riêng. Các sắc độ của dải màu được tách khỏi màu theo vai trò.
